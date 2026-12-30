@@ -2,6 +2,8 @@
 
 Search 600 synthetic Indian companies by name, former name or registration number (CIN), with state and status filters. Built for the FileSure internship assignment.
 
+**Live site:** https://filesure-company-search-three-beta.vercel.app
+
 ## Setup
 
 Requires Node 20.9 or later.
