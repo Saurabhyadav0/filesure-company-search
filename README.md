@@ -77,4 +77,4 @@ Unit tests use real rows, plus sweeps such as finding every company by its CIN, 
 
 ## AI use
 
-Built with Claude Code. The prompts and replies are in [`ai-chats/claude-code-session.md`](ai-chats/claude-code-session.md).
+Built with Claude Code. The full session, with prompts, replies, commands and output, is in [`ai-chats/claude-code-session.md`](ai-chats/claude-code-session.md).
